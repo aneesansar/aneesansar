@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Anees Ansar</h1>
 
 <p align="center">
-🚀 Full Stack Engineer | Cloud & Observability Enthusiast<br/>
+🚀 Full Stack Developer | Cloud, Security & Observability Engineer<br/>
 🔐 M.Sc. Cyber Security (ongoing) | LLM Observability Researcher
 </p>
 
@@ -13,39 +13,41 @@
 
 ## 👨‍💻 About Me
 
-I’m a **Full Stack Engineer** currently working at **engaige GmbH (Germany)**, with hands-on experience in building **secure, scalable, and observable systems**.
+I’m a **Full Stack Developer** with strong experience in building **secure, scalable, and observable web applications**.  
+Currently working at **engaige GmbH (Germany)**, I focus on production-grade systems that combine **modern frontend architectures, robust backend services, cloud deployments, and observability**.
 
-My work focuses on:
-- Modern **React & TypeScript** frontend architectures
-- **Python & FastAPI** backend services
-- **Cloud-native deployments** on Microsoft Azure
-- **Authentication, security, and observability** for production systems
+🎓 I am pursuing an **M.Sc. in Cyber Security** at **Brandenburg University of Technology**, where my research centers on **observability for multi-tenant LLM and RAG-based systems**.
 
-🎓 I’m pursuing an **M.Sc. in Cyber Security**, with my thesis focused on **observability in multi-tenant LLM systems**.
+I enjoy working at the intersection of **engineering, security, and system reliability**, and I value clean code, automation, and clear communication.
 
 ---
 
-## 🧠 Tech Stack & Expertise
+## 🧠 Core Expertise
 
-### Frontend
-- React.js, TypeScript
-- Modular & scalable UI architectures
-- Cypress (E2E testing)
+### Frontend Engineering
+- React.js, TypeScript, Tailwind CSS
+- Modular, scalable UI architectures
+- Migration projects (AngularJS → React)
+- Accessibility & responsive design
+- Cypress & Playwright for E2E testing
 
 ### Backend & APIs
 - Python, FastAPI
-- RESTful API design
-- PostgreSQL, MongoDB
+- REST APIs & GraphQL
+- PostgreSQL, MongoDB, Redis
+- Scalable backend workflows & integrations
 
-### DevOps & Cloud
-- Docker & containerization
-- Microsoft Azure (DNS, SSL, environments)
+### Cloud, DevOps & CI/CD
+- Docker & containerized deployments
+- Microsoft Azure (hosting, SSL/TLS, monitoring)
 - GitLab CI/CD automation
+- Linux-based environments
 
 ### Security & Observability
-- Keycloak (Authentication & RBAC)
+- Keycloak (Authentication, RBAC, OAuth2)
 - OpenTelemetry (Tracing & Metrics)
-- Prometheus & Grafana (Monitoring & Dashboards)
+- Prometheus, Grafana, Jaeger
+- Security-focused testing & monitoring
 
 ---
 
@@ -60,21 +62,75 @@ My work focuses on:
 ## 💼 Professional Experience
 
 ### Software Developer — **engaige GmbH**
-*Oct 2024 – Present | Frankfurt am Main*
+*Sep 2024 – Present | Frankfurt am Main*
 
-- Leading frontend development using **React & TypeScript**
-- Building modular UI components integrated with backend APIs
-- Designing **end-to-end observability for LLM systems**
-- Implementing tracing, metrics, and dashboards using **OpenTelemetry, Prometheus & Grafana**
-- Deploying containerized applications on **Microsoft Azure**
+- Leading development of an **AI-based document processing system** using **React & TypeScript**
+- Building and integrating **scalable backend services** with **Python & FastAPI**
+- Contributing to **LLM-based observability frameworks** for deeper operational insights
+- Working across teams to deliver **secure, scalable, and production-ready features**
+
+---
 
 ### Software Security Intern — **engaige GmbH**
-*Mar 2024 – Sep 2024*
+*Apr 2024 – Sep 2024 | Frankfurt am Main*
 
-- Implemented **Keycloak authentication and RBAC**
-- Configured **TLS / HTTPS / SSL** for production deployments
-- Built Azure monitoring dashboards with logs and alerts
-- Performed security-focused **E2E testing using Cypress**
+- Implemented **Keycloak authentication and RBAC**, reducing access-related issues by ~40%
+- Secured and deployed containerized applications on **Microsoft Azure**
+- Configured **TLS / HTTPS / SSL** and monitoring dashboards
+- Improved reliability through **security-focused E2E testing (Cypress)**
+
+---
+
+### Werkstudent React Developer — **engaige GmbH**
+*Nov 2023 – Mar 2024 | Frankfurt am Main*
+
+- Migrated frontend from **AngularJS to React**
+- Built responsive UI components with **React & Tailwind CSS**
+- Integrated frontend with backend APIs to streamline workflows
+
+---
+
+### Werkstudent Web Developer — **Sunvigo GmbH**
+*Nov 2022 – Oct 2023 | Köln*
+
+- Built and optimized **WordPress websites**
+- Increased landing-page conversion rates by up to **40%**
+- Conducted A/B testing and UX improvements based on metrics
+
+---
+
+### CMS Developer — **247 Developers**
+*Sep 2018 – Sep 2022 | Rawalpindi, Pakistan*
+
+- Delivered custom **WordPress & Shopify** solutions for international clients
+- Built reusable CMS modules using **PHP, HTML, CSS, and SQL**
+- Improved performance, structure, and SEO through technical optimization
+
+---
+
+## 📚 Projects & Research
+
+### 🔍 LLM Observability Framework *(Master’s Thesis)*
+**Brandenburg University of Technology** — *2025 – Present*
+
+- Designed an observability framework for **multi-tenant RAG-based LLM systems**
+- Built with **Python, FastAPI, TypeScript, OpenTelemetry, and Prometheus**
+
+---
+
+### 🏭 Anomaly Detection System for ICS
+**Study Project — BTU Cottbus** — *2023 – 2024*
+
+- Developed a Python-based anomaly detection toolbox
+- Used **statistical methods, PCA, and deep autoencoders**
+
+---
+
+### 📱 Trippy Adventure — Mobile Application
+**Final Year Project** — *2021 – 2022*
+
+- Built a cross-platform **React Native** mobile app
+- Integrated **WordPress REST APIs and WPGraphQL**
 
 ---
 
@@ -93,7 +149,7 @@ My work focuses on:
   <a href="https://www.linkedin.com/in/aneesansar95/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:aneesasnar95@gmail.com">
+  <a href="mailto:aneesansar95@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/aneesansar">
