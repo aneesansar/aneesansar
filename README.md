@@ -1,9 +1,7 @@
-<h1 align="center">👋 Hi, I'm Anees Ansar</h1>
+# 👋 Hi, I'm Anees Ansar
 
-<p align="center">
-🚀 Full Stack Developer | Cloud, Security & Observability Engineer<br/>
-🔐 M.Sc. Cyber Security (ongoing) | LLM Observability Researcher
-</p>
+🚀 **Full Stack Developer | Cloud, Security & Observability Engineer**  
+🔐 **M.Sc. Cyber Security | LLM Observability Researcher**
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aneesansar&color=blue" />
@@ -13,12 +11,13 @@
 
 ## 👨‍💻 About Me
 
-I’m a **Full Stack Developer** with strong experience in building **secure, scalable, and observable web applications**.  
-Currently working at **engaige GmbH (Germany)**, I focus on production-grade systems that combine **modern frontend architectures, robust backend services, cloud deployments, and observability**.
+I'm a **Full Stack Developer** with experience building **secure, scalable, and observable web applications** using modern frontend technologies, robust backend services, and cloud infrastructure.
 
-🎓 I am pursuing an **M.Sc. in Cyber Security** at **Brandenburg University of Technology**, where my research centers on **observability for multi-tenant LLM and RAG-based systems**.
+I hold an **M.Sc. in Cyber Security** from **Brandenburg University of Technology (BTU Cottbus–Senftenberg), Germany**, where my research focused on **observability in multi-tenant LLM and RAG-based systems**, including distributed tracing, monitoring, performance evaluation, and tenant-aware security.
 
-I enjoy working at the intersection of **engineering, security, and system reliability**, and I value clean code, automation, and clear communication.
+Through my professional experience at **engAIge GmbH (Germany)**, I've worked on production-grade applications integrating **React, TypeScript, Python, FastAPI, Docker, Azure, Keycloak, OpenTelemetry, Prometheus, and Grafana**.
+
+I'm passionate about working at the intersection of **full-stack engineering, cybersecurity, AI systems, and cloud technologies**, with a strong focus on clean architecture, automation, system reliability, and continuous learning.
 
 ---
 
